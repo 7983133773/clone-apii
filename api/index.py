@@ -5,7 +5,7 @@ app = Flask(__name__)
 app.json.sort_keys = False
 
 # Jis bhi API ko lagana ho, bas yahan uska URL paste kar do
-ORIGINAL_API = "https://example.com/api/lookup"
+ORIGINAL_API = "http://shuruuuapi.in/imei_info?key=Ayushhbabyy""
 
 
 def replace_branding(data):
