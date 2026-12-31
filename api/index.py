@@ -4,7 +4,7 @@ import requests
 app = Flask(__name__)
 app.json.sort_keys = False
 
-ORIGINAL_API = "https://shuruuuapi.in/aadhar_info?key=Demo&query"
+ORIGINAL_API = "https://shuruuuapi.in/aadhar_info?key=Demo&query={}"
 
 
 def replace_branding(data):
